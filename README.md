@@ -1,5 +1,9 @@
 # Factory Fabric
 
+<p align="center">
+  <img src="assets/factory-fabric-logo.png" alt="Factory Fabric logo" width="180" />
+</p>
+
 > **The open, vendor-neutral foundation for building your own Agentic Software Factory.**
 >
 > Connect the tools you already use. Govern how agents work. Turn engineering intent into reviewable, evidence-backed change.
