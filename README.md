@@ -1,7 +1,7 @@
-# Factory Fabric
+# ForgeJet
 
 <p align="center">
-  <img src="assets/factory-fabric-logo.png" alt="Factory Fabric logo" width="180" />
+  <img src="assets/forgejet-logo.png" alt="ForgeJet logo" width="180" />
 </p>
 
 > **The open, vendor-neutral foundation for building your own Agentic Software Factory.**
@@ -12,15 +12,19 @@
 ![Project status](https://img.shields.io/badge/status-design%20phase-blue)
 ![License](https://img.shields.io/badge/license-Apache--2.0-green)
 
-**Factory Fabric is an open-source project in its design phase.** This repository currently contains the product and architecture proposal; it does not yet contain an installable platform or production integrations. The first goal is to agree on a useful, secure, provider-neutral foundation before implementation begins.
+**ForgeJet is an open-source project in its design phase.** This repository currently contains the product and architecture proposal; it does not yet contain an installable platform or production integrations.
 
-[Why Factory Fabric](#why-factory-fabric) · [How it works](#how-it-works) · [Architecture](#architecture-at-a-glance) · [Design principles](#design-principles) · [Roadmap](#roadmap) · [Full platform specification](docs/PLATFORM_SPEC.md)
+<p align="center">
+  <img src="assets/forgejet-overview.png" alt="ForgeJet turns engineering intent into a governed, reviewable software change using the organization's chosen tracker, agent, AI gateway, and Git/CI stack." width="100%" />
+</p>
+
+[Why ForgeJet](#why-forgejet) · [How it works](#how-it-works) · [Architecture](#architecture-at-a-glance) · [Design principles](#design-principles) · [Roadmap](#roadmap) · [Full platform specification](docs/PLATFORM_SPEC.md)
 
 ---
 
 ## The idea
 
-An engineering organization may use Jira, Linear, or Azure DevOps for work; GitHub, GitLab, or Bitbucket for source; Claude Code, Codex, OpenHands, or another coding runtime; and a separate CI/CD, model gateway, identity provider, and cloud. Factory Fabric is intended to coordinate those systems as one **self-hosted, governed software production capability**.
+An engineering organization may use Jira, Linear, or Azure DevOps for work; GitHub, GitLab, or Bitbucket for source; Claude Code, Codex, OpenHands, or another coding runtime; and a separate CI/CD, model gateway, identity provider, and cloud. ForgeJet is intended to coordinate those systems as one **self-hosted, governed software production capability**.
 
 It should let a team assemble this lifecycle without adopting one prescribed vendor stack:
 
@@ -39,13 +43,13 @@ flowchart LR
 
 The system coordinates work and preserves evidence; it does **not** make a model the authority for product decisions, security policy, merge approval, or production access.
 
-## Why Factory Fabric
+## Why ForgeJet
 
 Most organizations already have systems of record and delivery pipelines. Replacing them with a single proprietary stack creates a new dependency and a difficult migration. Wiring each new agent to every ticket tracker, repository host, model endpoint, runner, identity provider, and observability backend creates a fragile web of point-to-point integrations.
 
-Factory Fabric proposes a third path: a small, explicit core with replaceable adapters and published contracts. The organization chooses its systems; the factory coordinates work across them.
+ForgeJet proposes a third path: a small, explicit core with replaceable adapters and published contracts. The organization chooses its systems; the factory coordinates work across them.
 
-| The organization chooses | Factory Fabric supplies |
+| The organization chooses | ForgeJet supplies |
 |---|---|
 | Work tracker and intake channels | A normalized work-item lifecycle and connector contract |
 | Coding agent, model, and AI gateway | Runtime and inference interfaces, policy enforcement points, and run limits |
@@ -83,7 +87,7 @@ flowchart TB
       Ops[Observability and incident systems]
     end
 
-    subgraph Fabric[Factory Fabric — self-hosted control plane]
+    subgraph ForgeJetPlane[ForgeJet — self-hosted control plane]
       Edge[Ingress and API]
       Orchestrator[Durable task orchestrator]
       Policy[Policy and approval service]
@@ -144,7 +148,7 @@ Standards are integration options, not mandatory dependencies. See [Standards an
 
 ## What this project is — and is not
 
-**Factory Fabric is intended to be** an integration and governance layer for enterprise agentic engineering: a self-hostable control plane, execution contracts, connector SDK, policy/evidence model, deployment patterns, and an operator experience.
+**ForgeJet is intended to be** an integration and governance layer for enterprise agentic engineering: a self-hostable control plane, execution contracts, connector SDK, policy/evidence model, deployment patterns, and an operator experience.
 
 **It is not intended to be** a new issue tracker, Git host, source code review system, model, universal AI gateway, coding agent, CI engine, Kubernetes distribution, or autonomous production deployer. It should integrate with those products and leave their responsibilities intact.
 
@@ -189,7 +193,7 @@ Contribution guidelines, code of conduct, security reporting, governance, and re
 
 ## Name and license
 
-**Factory Fabric** is a working project name. It describes a shared, modular integration fabric for composing an Agentic Software Factory; it is not a claim that the project is affiliated with any commercial factory product. The name has not received legal trademark clearance.
+**ForgeJet** combines *forge* (fabricating software) and *jet* (speed): the idea is software fabrication at maximum speed, with governance and evidence built into the process. The project is not affiliated with any commercial factory product. Trademark clearance has not been performed.
 
 The repository is licensed under **Apache-2.0**, which permits commercial adoption and includes an explicit patent grant. Project governance and contribution terms should be established before the first code contribution.
 
@@ -203,4 +207,4 @@ The repository is licensed under **Apache-2.0**, which permits commercial adopti
 
 ---
 
-<sub>Factory Fabric is community-driven design work. Product names and logos mentioned in the proposal belong to their respective owners.</sub>
+<sub>ForgeJet is community-driven design work. Product names and logos mentioned in the proposal belong to their respective owners.</sub>

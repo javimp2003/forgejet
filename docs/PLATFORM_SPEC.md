@@ -1,4 +1,4 @@
-# Factory Fabric — Platform and Product Specification
+# ForgeJet — Platform and Product Specification
 
 **Document status:** Proposed design · 0.1  
 **Project status:** Design-only; there is no executable implementation yet  
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Factory Fabric is a proposed self-hostable platform for composing, operating, and governing an Agentic Software Factory (ASF). It connects an organization's existing work intake, context sources, coding-agent runtimes, AI gateways, source-control systems, verification pipelines, deployment platforms, identity systems, and observability tools through explicit contracts and replaceable adapters.
+ForgeJet is a proposed self-hostable platform for composing, operating, and governing an Agentic Software Factory (ASF). It connects an organization's existing work intake, context sources, coding-agent runtimes, AI gateways, source-control systems, verification pipelines, deployment platforms, identity systems, and observability tools through explicit contracts and replaceable adapters.
 
 The platform's job is to make the delivery process **durable, observable, configurable, and governable**. It owns task lifecycle and correlation, policy checkpoints, execution dispatch, evidence collection, and adapter capability discovery. It does not own the underlying source of truth for tickets, code review, CI, models, identity, or production deployment.
 
@@ -24,7 +24,7 @@ An enterprise should be able to replace any one provider without rebuilding its 
 
 ### The name
 
-**Factory Fabric** is the proposed public name. A fabric is a shared structure made from distinct threads; the metaphor fits a system that connects separate products without requiring them to become one product. Treat it as a working name until trademark and repository-name review is complete.
+**ForgeJet** combines *forge* (fabricating software) and *jet* (speed): software fabrication at maximum speed, while keeping governance and evidence in the loop. Trademark clearance has not been performed.
 
 ---
 
@@ -50,7 +50,7 @@ Point-to-point integrations multiply maintenance work. A system that hardcodes o
 
 ### 3.1 Goals
 
-Factory Fabric should:
+ForgeJet should:
 
 - Provide a stable, documented, versioned domain model for tasks, runs, plans, approvals, changes, evidence, and outcomes.
 - Connect independently selected providers through replaceable adapters and published capability contracts.
@@ -82,7 +82,7 @@ The platform will not attempt to:
 
 ### 3.3 Product boundary
 
-| Responsibility | Owned by Factory Fabric | Remains with external system |
+| Responsibility | Owned by ForgeJet | Remains with external system |
 |---|---|---|
 | Work | Normalized task ID, correlation, factory lifecycle | Ticket or incident as authoritative business record |
 | Planning | Plan artifact, policy checkpoint, acceptance mapping | Product requirements and human ownership |
@@ -251,7 +251,7 @@ sequenceDiagram
 
 ### 6.1 What “provider-neutral” means
 
-Provider-neutrality means the core depends on **Factory Fabric domain contracts**, not vendor SDK objects or endpoint assumptions. It does not mean all systems implement identical features, nor that an adapter can always translate one provider's concept into another without information loss.
+Provider-neutrality means the core depends on **ForgeJet domain contracts**, not vendor SDK objects or endpoint assumptions. It does not mean all systems implement identical features, nor that an adapter can always translate one provider's concept into another without information loss.
 
 The platform should:
 
@@ -759,7 +759,7 @@ The architecture should keep the selected products behind adapters so the first 
 - **Agentic Software Factory (ASF):** an operating model that moves engineering intent through bounded agent work, verification, review, delivery, and feedback.
 - **Control plane:** components that schedule, govern, track, and authorize work.
 - **Execution plane:** components that run agent code, CI checks, or deployment jobs.
-- **Connector / adapter:** a provider-specific implementation of a versioned Factory Fabric contract.
+- **Connector / adapter:** a provider-specific implementation of a versioned ForgeJet contract.
 - **Capability:** an operation or guarantee an adapter explicitly supports.
 - **Evidence:** machine- or human-verifiable record tied to a specific task, run, commit, artifact, policy decision, or deployment.
 - **Workspace:** bounded environment in which a coding runtime can inspect and modify a source tree.
