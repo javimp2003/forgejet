@@ -15,7 +15,7 @@
 **ForgeJet is an open-source project in its design phase.** This repository currently contains the product and architecture proposal; it does not yet contain an installable platform or production integrations.
 
 <p align="center">
-  <img src="assets/forgejet-overview.png" alt="ForgeJet turns engineering intent into a governed, reviewable software change using the organization's chosen tracker, agent, AI gateway, and Git/CI stack." width="100%" />
+  <img src="assets/forgejet-overview.png" alt="ForgeJet conceptual architecture: vendor-neutral work intake, engineering systems, agents and AI flow through a self-hosted control plane for orchestration, policy, connectors, execution, audit, approvals, budgets and observability, producing isolated execution, independent verification, reviewable delivery, and feedback." width="100%" />
 </p>
 
 [Why ForgeJet](#why-forgejet) · [How it works](#how-it-works) · [Architecture](#architecture-at-a-glance) · [Design principles](#design-principles) · [Roadmap](#roadmap) · [Full platform specification](docs/PLATFORM_SPEC.md)
